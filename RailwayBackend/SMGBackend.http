@@ -1,0 +1,6 @@
+@SMGBackend_HostAddress = http://localhost:5128
+
+GET {{SMGBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
